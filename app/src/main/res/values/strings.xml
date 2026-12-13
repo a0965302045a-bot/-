@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">動態島 R9</string>
+    <string name="accessibility_service_label">動態島 R9（全屏/鏡頭覆蓋核心）</string>
+    <string name="accessibility_service_description">用於在 AQUOS R9 挖孔鏡頭、橫屏與全屏應用程式上方流暢顯示 iPhone 比例動態島、音樂控制器、通話黃點與錄影紅點。本服務不收集任何個人資料。</string>
+    <string name="notification_listener_label">動態島 R9 音樂與狀態監聽</string>
+</resources>
